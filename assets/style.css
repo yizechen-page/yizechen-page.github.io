@@ -140,3 +140,18 @@ footer {
 .member-card .member-description { margin-top: 9px; color: #444; }
 @media (max-width: 740px) { .member-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 480px) { .member-grid { grid-template-columns: 1fr; } .member-card { width: 100%; max-width: 340px; margin: auto; } }
+
+/* Spacious academic gallery; bios are available by hover, tap, or keyboard. */
+.group-section { padding: 8px 0 12px; border-bottom: 1px solid #e3e9e4; }
+.group-section h2 { font-size: 24px; font-weight: 500; margin-top: 30px; }
+.gallery-help { color: #616961; font-size: 14px; }
+.member-card { padding: 14px 14px 18px; border-color: #e3e8e4; }
+.member-portrait { position: relative; margin-bottom: 16px; }
+.bio-toggle { display: block; position: relative; width: 100%; padding: 0; border: 0; background: #fafbf8; cursor: pointer; color: inherit; font: inherit; }
+.bio-toggle:focus-visible { outline: 3px solid var(--green); outline-offset: 4px; }
+.member-portrait .member-photo { margin: 0; }
+.bio-cue { position: absolute; bottom: 8px; right: 8px; z-index: 3; background: #fff; color: var(--green); padding: 3px 8px; border-radius: 3px; font-size: 12px; }
+.member-bio { position: absolute; inset: 0; padding: 18px 18px 40px; background: rgba(26, 72, 46, .96); color: #fff; overflow-y: auto; pointer-events: none; display: flex; align-items: center; }
+.member-bio[hidden] { display: none; }
+.member-bio p { font-size: 15px; line-height: 1.6; margin: auto; }
+@media (hover: none) { .member-bio { pointer-events: auto; } .bio-toggle { z-index: 1; } .member-bio { z-index: 2; bottom: 35px; } }
