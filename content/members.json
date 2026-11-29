@@ -8,7 +8,7 @@
         "role": "PhD Student",
         "email": "nbelay@ualberta.ca",
         "url": "https://scholar.google.com/citations?user=YqeXmL8AAAAJ&hl=en",
-        "description": "co-advised with Petr Musilek"
+        "bio": "co-advised with Petr Musilek"
       },
       {
         "name": "Mariam Mughees",
@@ -16,7 +16,7 @@
         "role": "PhD Student",
         "email": "mughees@ualberta.ca",
         "url": "https://scholar.google.com/citations?user=4BXGag8AAAAJ&hl=en",
-        "description": "co-advised with Ryan Yunwei Li"
+        "bio": "co-advised with Ryan Yunwei Li"
       },
       {
         "name": "Xuan He",
@@ -24,7 +24,7 @@
         "role": "PhD Student",
         "email": "xhe085@connect.hkust-gz.edu.cn",
         "url": "https://scholar.google.com/citations?user=y1A1wqEAAAAJ&hl=en",
-        "description": "co-advised with Danny Tsang@HKUST"
+        "bio": "co-advised with Danny Tsang@HKUST"
       },
       {
         "name": "Chengyang Gu",
@@ -32,7 +32,7 @@
         "role": "PhD Student",
         "email": "cgu893@connect.hkust-gz.edu.cn",
         "url": "https://scholar.google.com/citations?user=sDZf3BgAAAAJ&hl=en",
-        "description": "co-advised with Hui Xiong@HKUST"
+        "bio": "co-advised with Hui Xiong@HKUST"
       },
       {
         "name": "Siyang Li",
@@ -40,7 +40,7 @@
         "role": "PhD Student",
         "email": "sli572@connect.hkust-gz.edu.cn",
         "url": "https://scholar.google.com/citations?user=oXA7mVEAAAAJ&hl=en",
-        "description": "co-advised with Hui Xiong@HKUST"
+        "bio": "co-advised with Hui Xiong@HKUST"
       },
       {
         "name": "Chen Yang",
@@ -48,7 +48,7 @@
         "role": "PhD Student",
         "email": "cyang529@connect.hkust-gz.edu.cn",
         "url": "",
-        "description": "co-advised with Danny Tsang@HKUST"
+        "bio": "co-advised with Danny Tsang@HKUST"
       },
       {
         "name": "Peixian Huang",
@@ -56,7 +56,7 @@
         "role": "PhD Student",
         "email": "peixian4@ualberta.ca",
         "url": "",
-        "description": ""
+        "bio": "Peixian Huang is a phd student in the group."
       },
       {
         "name": "Omar Tounsi",
@@ -64,7 +64,7 @@
         "role": "PhD Student",
         "email": "tounsi@ualberta.ca",
         "url": "",
-        "description": ""
+        "bio": "Omar Tounsi is a phd student in the group."
       }
     ]
   },
@@ -77,7 +77,7 @@
         "role": "MSc Student",
         "email": "jaskeer1@ualberta.ca",
         "url": "https://www.linkedin.com/in/jassingh123/",
-        "description": ""
+        "bio": "Jaskeerat Singh is a msc student in the group."
       }
     ]
   },
@@ -90,7 +90,174 @@
         "role": "Postdoctoral Researcher",
         "email": "xiaogui@ualberta.ca",
         "url": "",
-        "description": "PhD from University of Regina, co-advised with Evan Davies"
+        "bio": "PhD from University of Regina, co-advised with Evan Davies"
+      }
+    ]
+  },
+  {
+    "title": "Alumni",
+    "members": [
+      {
+        "name": "Qingyan Zhu",
+        "photo": "qingyan-zhu",
+        "role": "Alumnus",
+        "email": "",
+        "url": "",
+        "bio": "MPhil from HKUST; now Machine Learning Engineer at NIO."
+      },
+      {
+        "name": "Ruohong Liu",
+        "photo": "ruohong-liu",
+        "role": "Alumnus",
+        "email": "",
+        "url": "https://scholar.google.com/citations?user=9O0UX44AAAAJ&hl=en",
+        "bio": "MPhil from HKUST; now PhD student at Oxford."
+      },
+      {
+        "name": "Yuxin Pan",
+        "photo": "yuxin-pan",
+        "role": "Alumnus",
+        "email": "",
+        "url": "",
+        "bio": "PhD from HKUST; now Postdoctoral Researcher at City University of Hong Kong."
+      }
+    ]
+  },
+  {
+    "title": "Visiting Students, Undergrads, and Interns · 2026",
+    "members": [
+      {
+        "name": "Marwan Belquas",
+        "photo": "marwan-belquas",
+        "role": "2026",
+        "email": "",
+        "url": "",
+        "bio": "Alberta; USRA."
+      },
+      {
+        "name": "Karla Daniela Santibañez Uriostegui",
+        "photo": "karla-daniela-santibanez-uriostegui",
+        "role": "2026",
+        "email": "",
+        "url": "",
+        "bio": "UNAM; Mitacs Globalink."
+      },
+      {
+        "name": "Nan Zou",
+        "photo": "nan-zou",
+        "role": "2026",
+        "email": "",
+        "url": "",
+        "bio": "BNU; Mitacs Globalink."
+      },
+      {
+        "name": "Marko Kljakic",
+        "photo": "marko-kljakic",
+        "role": "2026",
+        "email": "",
+        "url": "",
+        "bio": "Alberta."
+      },
+      {
+        "name": "Daksh Sethi",
+        "photo": "daksh-sethi",
+        "role": "2026",
+        "email": "",
+        "url": "",
+        "bio": "Alberta."
+      },
+      {
+        "name": "Muhammad Abdur Rab Siddiqui",
+        "photo": "muhammad-abdur-rab-siddiqui",
+        "role": "2026",
+        "email": "",
+        "url": "",
+        "bio": "Alberta."
+      },
+      {
+        "name": "Jack Forrest",
+        "photo": "jack-forrest",
+        "role": "2026",
+        "email": "",
+        "url": "",
+        "bio": "Oxford."
+      },
+      {
+        "name": "Hongxi Shen",
+        "photo": "hongxi-shen",
+        "role": "2026",
+        "email": "",
+        "url": "",
+        "bio": "Alberta."
+      }
+    ]
+  },
+  {
+    "title": "Visiting Students, Undergrads, and Interns · 2025",
+    "members": [
+      {
+        "name": "Zhiyan Piao",
+        "photo": "zhiyan-piao",
+        "role": "2025",
+        "email": "",
+        "url": "",
+        "bio": "ECNU; UARE Program."
+      },
+      {
+        "name": "Jinzhao Lian",
+        "photo": "jinzhao-lian",
+        "role": "2025",
+        "email": "",
+        "url": "",
+        "bio": "RUC; CSC."
+      },
+      {
+        "name": "Zequan Fang",
+        "photo": "zequan-fang",
+        "role": "2025",
+        "email": "",
+        "url": "",
+        "bio": "HUST; CSC."
+      },
+      {
+        "name": "Xinyi Liu",
+        "photo": "xinyi-liu",
+        "role": "2025",
+        "email": "",
+        "url": "",
+        "bio": "SCUT."
+      },
+      {
+        "name": "Arnav Kumar",
+        "photo": "arnav-kumar",
+        "role": "2025",
+        "email": "",
+        "url": "",
+        "bio": "Alberta; USRA."
+      },
+      {
+        "name": "Ayodeji Oyelakin",
+        "photo": "ayodeji-oyelakin",
+        "role": "2025",
+        "email": "",
+        "url": "",
+        "bio": "Birmingham City University; Mitacs Globalink."
+      },
+      {
+        "name": "Xiaowei Wang",
+        "photo": "xiaowei-wang",
+        "role": "2025",
+        "email": "",
+        "url": "",
+        "bio": "Visiting PhD student from CUHK."
+      },
+      {
+        "name": "Yin Zhang",
+        "photo": "yin-zhang",
+        "role": "2025",
+        "email": "",
+        "url": "",
+        "bio": "Alberta."
       }
     ]
   }
