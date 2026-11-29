@@ -19,14 +19,6 @@
         "bio": "co-advised with Ryan Yunwei Li"
       },
       {
-        "name": "Xuan He",
-        "photo": "xuan-he",
-        "role": "PhD Student",
-        "email": "xhe085@connect.hkust-gz.edu.cn",
-        "url": "https://scholar.google.com/citations?user=y1A1wqEAAAAJ&hl=en",
-        "bio": "co-advised with Danny Tsang@HKUST"
-      },
-      {
         "name": "Chengyang Gu",
         "photo": "chengyang-gu",
         "role": "PhD Student",
@@ -98,12 +90,12 @@
     "title": "Alumni",
     "members": [
       {
-        "name": "Qingyan Zhu",
-        "photo": "qingyan-zhu",
-        "role": "Alumnus",
-        "email": "",
-        "url": "",
-        "bio": "MPhil from HKUST; now Machine Learning Engineer at NIO."
+        "name": "Xuan He",
+        "photo": "xuan-he",
+        "role": "PhD Student",
+        "email": "xhe085@connect.hkust-gz.edu.cn",
+        "url": "https://scholar.google.com/citations?user=y1A1wqEAAAAJ&hl=en",
+        "bio": "PhD from HKUST; now electricity trader."
       },
       {
         "name": "Ruohong Liu",
@@ -117,9 +109,17 @@
         "name": "Yuxin Pan",
         "photo": "yuxin-pan",
         "role": "Alumnus",
+        "email": "yuxin.pan@connect.ust.hk",
+        "url": "https://scholar.google.com/citations?user=hqYFb80AAAAJ&hl=zh-CN",
+        "bio": "PhD from HKUST; now Postdoctoral Researcher at City University of Hong Kong."
+      },
+            {
+        "name": "Qingyan Zhu",
+        "photo": "qingyan-zhu",
+        "role": "Alumnus",
         "email": "",
         "url": "",
-        "bio": "PhD from HKUST; now Postdoctoral Researcher at City University of Hong Kong."
+        "bio": "MPhil from HKUST; now Machine Learning Engineer at NIO."
       }
     ]
   },
