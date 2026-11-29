@@ -1,7 +1,7 @@
 <h1>Group</h1>
 <p class="group-subtitle"><strong>Aπe · Artificial Physical Intelligence &amp; Energy</strong></p>
 <p>I am very fortunate to work with the following talented researchers.</p>
-<p class="gallery-help">Hover over a photo or select “View bio” to learn more.</p>
+<p class="gallery-help">Hover over a photo to learn more. On a phone, tap the photo.</p>
 {% for group in groups %}
 <section class="group-section" aria-labelledby="group-{{ loop.index }}">
 <h2 id="group-{{ loop.index }}">{{ group.title }}</h2>
@@ -11,7 +11,7 @@
 <div class="member-portrait">
 <button class="bio-toggle" type="button" aria-expanded="false" aria-controls="bio-{{ member.photo }}" aria-label="View biography of {{ member.name }}">
 <img class="member-photo{% if member.is_default %} is-default{% endif %}" src="{{ member.photo_url }}" alt="{% if member.is_default %}University of Alberta crest{% else %}{{ member.name }}{% endif %}" width="240" height="240" loading="lazy" onerror="this.onerror=null;this.src='assets/people/default.png';this.classList.add('is-default');this.alt='University of Alberta crest';">
-<span class="bio-cue">View bio</span>
+
 </button>
 <div class="member-bio" id="bio-{{ member.photo }}" hidden><p>{{ member.bio }}</p></div>
 </div>

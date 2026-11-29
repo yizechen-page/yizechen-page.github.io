@@ -1,0 +1,38 @@
+[
+  {
+    "date": "2026",
+    "html": "<p>Sessions and Workshops on Data Center Grid Integration: I will be organizing sessions on data center grid integrations at this year's INFORMS Annual Meeting, and presenting at 65th IEEE Conference on Decision and Control. </p><ul><li><p>\"Untapping AI Load Flexibility for Grid Objectives\", Invited session \"<a href=\"https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/EventDetail.aspx?evt=286\">Grid-Interactive AI Data Centers: From Disruptive Loads to Coordinated Resources</a>\", INFORMS Annual Meeting 2026</p></li><li><p>\"Caching and Accelerator Scheduling for Sustainable AI Load Serving\", IEEE CDC Workshop on \"<a href=\"https://cdc2026-powering-ai.github.io/\">Powering AI: Systems and Control at the Data Center–Grid Interface</a>\"</p></li></ul>"
+  },
+  {
+    "date": "2026-06",
+    "html": "<p>Summer talks and panels: Invited talks at Victoria PIMS, ACM e-Energy, PES General Meeting, Cross Future AI Summit, MIT, and Peking University.</p><ul><li><p>\"Laxity as the Guide: Enabling Reliable and Grid-Interactive Reinforcement Learning for HVACs and Data Centers\", Pacific Institute for Mathematics Sciences, <a href=\"https://www.pims.math.ca/events/260525-ccmmfreae\">Capstone on Mathematical Modeling for Renewable Energy and Environment</a></p></li><li><p>\"To Defer or To Shift? The Role of AI Data Center Flexibility on Grid Interconnection\", <a href=\"https://sites.google.com/tilburguniversity.edu/caef2026\">ACM e-Energy Computational Aspects of Energy Flexibility Workshop</a></p></li><li><p>\"Mitigating Disruptive AI Demand Impact through Embracing LLM and GPU Diversity\", PES General Meeting Panel on \"<a href=\"https://drive.google.com/file/d/1SZPhUIjfTE19Ht_LrioyTsvqNgjeNNCu/view\">Optimal Operation and Integration of Large Data Centers in the Grid</a>\"</p></li><li><p>\"Orchestrating Proactive AI Data Load with Sustainable Power Grids\", Cross Future AI Summit, workshop on \"<a href=\"https://www.cross-future.com/\">Emerging Technologies for AIDC Resilience Improvement</a>\", and <a href=\"https://www.rahmankhorramfar.com/eimc2-seminars\">MIT EIMC2 Seminar Series</a></p></li><li><p>\"Flexibility-Enabled LLM Serving for Power Grids\", <a href=\"https://amr.pku.edu.cn/xwzx/xwkx/5b27566d88d04233939ff40a8b99ead2.htm\">Peking University Summer School</a></p></li></ul>"
+  },
+  {
+    "date": "2026-02",
+    "html": "<p>Works on constraint screening for Unit Commitment problem: We recently got two papers accepted for publication on greatly accelerating unit commitment solution procedures, check them out!</p><ul><li><p>X. He, Y. Pan, Y. Chen, and D. H. K. Tsang. \"Vertex-Guided Redundant Constraints Identification for Unit Commitment\", Accepted by IEEE Transactions on Power Systems, 2026. Arxiv preprint, 2025 [<a href=\"https://www.arxiv.org/abs/2507.09280\">link</a>][<a href=\"https://github.com/Hexuan085/UC\">code</a>]</p></li><li><p>X. He, H. Wen, Y. Zhang, Y. Chen, and D. H. K. Tsang. \"Modeling and Tackling Unit Commitment Constraint Screening under Uncertainty\",  Accepted by Applied Energy, arXiv:2408.05185, 2026 [<a href=\"https://www.sciencedirect.com/science/article/pii/S0306261926002345\">link</a>]</p></li></ul>"
+  },
+  {
+    "date": "2026-02",
+    "html": "<p>Workshop paper submission at e-Energy 2026: This year I am serving the workshop chair for <a href=\"https://energy.acm.org/conferences/eenergy/2026/\">ACM e-Energy</a> to be held in Banff this summer. We have six great workshops organized, covering a wide spectrum of energy systems and computation techniques. Please consider submitting your workshop posters, papers and talk abstracts!</p>"
+  },
+  {
+    "date": "2026-01",
+    "html": "<p>RL papers at Neurips 2025 and AAMAS 2026: </p><ul><li><p>\"<a href=\"https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=G1NiRmwAAAAJ&amp;sortby=pubdate&amp;citation_for_view=G1NiRmwAAAAJ:abG-DnoFyZgC\">Multi-Task Vehicle Routing Solver via Mixture of Specialized Experts under State-Decomposable MDP</a>\" for solving large-scale VRP problem via mixture of experts by utilizing compositional structure; </p></li><li><p>\"<a href=\"https://arxiv.org/abs/2601.08107\">STO-RL: Offline RL under Sparse Rewards via LLM-Guided Subgoal Temporal Order</a>\" for using LLM-guided subgoal sequences to solve challenging offline RL tasks under sparse reward signals.</p></li></ul>"
+  },
+  {
+    "date": "2025-09",
+    "html": "<p>Emission and Power Systems Tutorial at SmartGridComm 2025: Together with Xin Chen from TAMU and Yuanyuan Shi from UCSD, we are organizing and presenting a tutorial \"<a href=\"https://sites.google.com/ucsd.edu/smartgridcomm-carbon-tutorial/home\">Modeling and Optimization for Carbon Emissions in Power Systems</a>\" this September in Toronto. Slides and coding tutorials are both available online. Look forward to more conversations in clean power grids through the lens of emission reduction!</p>"
+  },
+  {
+    "date": "2025-07",
+    "html": "<p>Presentations at incoming conferences: In July, I am giving an oral talk for our best workshop paper \"<a href=\"https://arxiv.org/abs/2507.07769\">BEAVER: Building Environments with Assessable Variation for Evaluating Multi-Objective Reinforcement Learning</a>\" at ICML CO-BUILD 2025 (Workshop on Computational Optimization of Buildings) in Vancouver. In PES General Meeting I am also presenting two works: our IEEE Transactions on Power Systems paper \"<a href=\"https://ieeexplore.ieee.org/abstract/document/10589300\">Long-Term Carbon-Efficient Planning for Geographically Shiftable Resources: A Monte Carlo Tree Search Approach</a>\", which look into the flexibility potential of demands in reducing long-term power grid carbon emissions via an MCTS-based efficient search approach; and \"<a href=\"https://arxiv.org/abs/2503.07756\">Short-Term Load Forecasting for AI-Data Center</a>\", which proposes a novel approach to predict power demand for LLM-based computations.</p>"
+  },
+  {
+    "date": "2025-05",
+    "html": "<p>Invited talk at Harvard PAI: I am giving a talk entitled \"Elephant AI in the Power Room: Electric-Power Challenges and Opportunities for LLM\" at <a href=\"https://pai.seas.harvard.edu/Events.html\">Harvard Power and AI Initiative</a> highlighting our recent works on AI data centers' power profiles and power management opportunities. Slides are <a href=\"https://drive.google.com/file/d/1rKRhGSY4QNLcBPSr83It1Dpl8Wc_7m2I/view?usp=sharing\">here</a>. </p>"
+  },
+  {
+    "date": "2025-01",
+    "html": "<p>RL papers at ICLR 2025 and AAMAS 2025: \"<a href=\"https://openreview.net/forum?id=fDGPIuCdGi\">Efficient Discovery of Pareto Front for Multi-Objective Reinforcement Learning</a>\" at ICLR, where we connected constrained reinforcement learning with novel Pareto front discovery to tackle multi-objective RL (MORL) problems. \"<a href=\"https://arxiv.org/abs/2502.08340\">Hierarchical Learning-based Graph Partition for Large-scale Vehicle Routing Problems</a>\" at AAMAS, where we scaled up neural solvers for vehicle routing problem to over 10,000 nodes!</p>"
+  }
+]
