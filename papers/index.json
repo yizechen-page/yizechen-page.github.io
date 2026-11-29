@@ -1,0 +1,14 @@
+{
+  "carbon-flow": {
+    "citation_key": "yshen2025carbonemissionflowtracingfas",
+    "summary": "How can we quantify where electricity-related carbon emissions flow through a power network?"
+  },
+  "unit-commitment": {
+    "citation_key": "xhe2026vertexguidedredundantconstra",
+    "summary": "Which transmission constraints can be removed before solving unit commitment?"
+  },
+  "convex-control": {
+    "citation_key": "ychen2019optimalcontrolvianeuralnetwo",
+    "summary": "How can learned models retain a structure that supports efficient optimization?"
+  }
+}
