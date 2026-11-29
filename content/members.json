@@ -124,7 +124,7 @@
     ]
   },
   {
-    "title": "Visiting Students, Undergrads, and Interns · 2026",
+    "title": "Visiting Students, Undergrads, and Interns",
     "members": [
       {
         "name": "Marwan Belquas",
@@ -141,14 +141,6 @@
         "email": "",
         "url": "",
         "bio": "UNAM; Mitacs Globalink."
-      },
-      {
-        "name": "Nan Zou",
-        "photo": "nan-zou",
-        "role": "2026",
-        "email": "",
-        "url": "",
-        "bio": "BNU; Mitacs Globalink."
       },
       {
         "name": "Marko Kljakic",
@@ -175,14 +167,6 @@
         "bio": "Alberta."
       },
       {
-        "name": "Jack Forrest",
-        "photo": "jack-forrest",
-        "role": "2026",
-        "email": "",
-        "url": "",
-        "bio": "Oxford."
-      },
-      {
         "name": "Hongxi Shen",
         "photo": "hongxi-shen",
         "role": "2026",
@@ -190,11 +174,6 @@
         "url": "",
         "bio": "Alberta."
       }
-    ]
-  },
-  {
-    "title": "Visiting Students, Undergrads, and Interns · 2025",
-    "members": [
       {
         "name": "Zhiyan Piao",
         "photo": "zhiyan-piao",
