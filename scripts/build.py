@@ -16,7 +16,7 @@ shutil.copy(ROOT / "publications.bib", OUT / "publications.bib")
 (OUT / "citations").mkdir(exist_ok=True)
 env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape())
 base = env.get_template("base.html")
-nav = [("Home", "index.html"), ("Group", "people.html"), ("Publications", "publications.html"), ("Courses", "courses.html")]
+nav = [("About", "index.html"), ("Group", "people.html"), ("Publications", "publications.html"), ("Courses", "courses.html")]
 
 def render(path, title, body, active, root=""):
     (OUT / path).write_text(base.render(title=title, body=body, active=active, root=root, navigation=nav, year=date.today().year), encoding="utf-8")
@@ -63,14 +63,14 @@ for slug, meta in metadata.items():
     p = next(p for p in papers if p["key"] == meta["citation_key"])
     p.update(overview=slug, summary=meta["summary"])
     highlights.append(p)
-    body = '<p><a href="../index.html">Home</a> · <a href="../publications.html">Publications</a></p>' + markdown.markdown((ROOT / "papers" / f"{slug}.md").read_text())
+    body = '<p><a href="../index.html">About</a> · <a href="../publications.html">Publications</a></p>' + markdown.markdown((ROOT / "papers" / f"{slug}.md").read_text())
     body += '<h2>Paper</h2><p>' + escape(p["title"]) + '</p><p>' + escape(p["authors"]) + '</p>'
     if safe_url(p.get("url", "")):
         body += '<p><a href="' + escape(p["url"], quote=True) + '">Read the paper</a></p>'
     body += '<p><a download href="../citations/' + p["key"] + '.bib">Download BibTeX</a></p>'
     render(f"papers/{slug}.html", p["title"], body, "publications.html", "../")
 home = env.from_string((ROOT / "content/home.html").read_text()).render(news=(ROOT / "content/news.html").read_text(), highlights=highlights)
-render("index.html", "Home", home, "index.html")
+render("index.html", "About", home, "index.html")
 groups = json.loads((ROOT / "content/members.json").read_text())
 for group in groups:
     for member in group["members"]:
