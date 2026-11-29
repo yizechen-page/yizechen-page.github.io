@@ -16,7 +16,7 @@ shutil.copy(ROOT / "publications.bib", OUT / "publications.bib")
 (OUT / "citations").mkdir(exist_ok=True)
 env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape())
 base = env.get_template("base.html")
-nav = [("Home", "index.html"), ("People", "people.html"), ("Publications", "publications.html"), ("Courses", "courses.html")]
+nav = [("Home", "index.html"), ("Group", "people.html"), ("Publications", "publications.html"), ("Courses", "courses.html")]
 
 def render(path, title, body, active, root=""):
     (OUT / path).write_text(base.render(title=title, body=body, active=active, root=root, navigation=nav, year=date.today().year), encoding="utf-8")
@@ -71,7 +71,7 @@ for slug, meta in metadata.items():
     render(f"papers/{slug}.html", p["title"], body, "publications.html", "../")
 home = env.from_string((ROOT / "content/home.html").read_text()).render(news=(ROOT / "content/news.html").read_text(), highlights=highlights)
 render("index.html", "Home", home, "index.html")
-for page, title in [("people", "People"), ("courses", "Courses")]:
+for page, title in [("people", "Group"), ("courses", "Courses")]:
     render(page + ".html", title, (ROOT / "content" / (page + ".html")).read_text(), page + ".html")
 (OUT / ".nojekyll").touch()
 print(f"Built {len(papers)} publications and {len(highlights)} paper introductions in {OUT}")
