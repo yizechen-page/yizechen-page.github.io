@@ -39,9 +39,10 @@ for key, entry in bib.entries.items():
     fields["bibtex"] = citation
     (OUT / "citations" / f"{key}.bib").write_text(citation, encoding="utf-8")
     papers.append(fields)
-papers.sort(key=lambda p: (p.get("year", ""), p["title"]), reverse=True)
-rows = []
-for p in papers:
+listed_papers = [p for p in papers if p.get("website_hide", "").lower() != "true"]
+listed_papers.sort(key=lambda p: int(p.get("cv_order", "999999")))
+rows = {}
+for p in listed_papers:
     venue = ". ".join(filter(None, [p.get("journal") or p.get("booktitle"), p.get("year"), p.get("note")]))
     links = []
     for field, label in [("url", "Paper"), ("doi", "DOI"), ("code", "Code"), ("project", "Project"), ("slides", "Slides"), ("video", "Video")]:
@@ -54,9 +55,12 @@ for p in papers:
     if slug in metadata:
         links.append(f'<a href="papers/{escape(slug)}.html">Overview</a>')
     links.append(f'<a download href="citations/{p["key"]}.bib">Download citation</a>')
-    rows.append(f'<article class="paper"><h3>{escape(p["title"])}</h3><p>{escape(p["authors"])}</p><p class="venue">{escape(venue)}</p><div class="links">{"".join(links)}</div><details><summary>BibTeX</summary><pre>{escape(p["bibtex"])}</pre></details></article>')
-body = '<h1>Publications</h1><p><a href="publications.bib" download>Download bibliography</a> · <a href="https://scholar.google.com/citations?user=G1NiRmwAAAAJ">Google Scholar</a></p><label for="search">Search publications</label><input id="search" type="search" placeholder="Title, author, year, or venue"><p id="empty" hidden>No publications match your search.</p>' + "".join(rows)
-body += """<script>const search=document.getElementById('search');const rows=[...document.querySelectorAll('.paper')];search.addEventListener('input',()=>{const query=search.value.toLowerCase().trim();let count=0;for(const row of rows){row.hidden=!row.textContent.toLowerCase().includes(query);if(!row.hidden)count++;}document.getElementById('empty').hidden=count>0;});</script>"""
+    rows[p['key']] = f'<article class="paper"><h3>{escape(p["title"])}</h3><p>{escape(p["authors"])}</p><p class="venue">{escape(venue)}</p><div class="links">{"".join(links)}</div><details><summary>BibTeX</summary><pre>{escape(p["bibtex"])}</pre></details></article>'
+body = '<h1>Publications</h1><div class="publication-tabs" aria-label="Publication links"><a href="publications.bib" download>Download BibTeX</a><a href="https://scholar.google.com/citations?user=G1NiRmwAAAAJ">Google Scholar</a><a href="#journals">Preprints / Journal Papers</a><a href="#conferences">Conference Papers</a></div><label for="search">Search publications</label><input id="search" type="search" placeholder="Title, author, year, or venue"><p id="empty" hidden>No publications match your search.</p>'
+for section_id, label, is_conference in [("journals", "Preprints / Journal Papers", False), ("conferences", "Conference Papers", True)]:
+    selected = [p for p in listed_papers if ("Conference" in p.get("category", "")) == is_conference]
+    body += f'<section class="publication-section" id="{section_id}"><h2>{label}</h2>' + "".join(rows[p["key"]] for p in selected) + '</section>'
+body += """<script>const search=document.getElementById('search');const rows=[...document.querySelectorAll('.paper')];search.addEventListener('input',()=>{const query=search.value.toLowerCase().trim();let count=0;for(const row of rows){row.hidden=!row.textContent.toLowerCase().includes(query);if(!row.hidden)count++;}document.getElementById('empty').hidden=count>0;for(const section of document.querySelectorAll('.publication-section')){section.hidden=![...section.querySelectorAll('.paper')].some(row=>!row.hidden);}});</script>"""
 render("publications.html", "Publications", body, "publications.html")
 highlights = []
 for slug, meta in metadata.items():
@@ -69,7 +73,31 @@ for slug, meta in metadata.items():
         body += '<p><a href="' + escape(p["url"], quote=True) + '">Read the paper</a></p>'
     body += '<p><a download href="../citations/' + p["key"] + '.bib">Download BibTeX</a></p>'
     render(f"papers/{slug}.html", p["title"], body, "publications.html", "../")
-home = env.from_string((ROOT / "content/home.html").read_text()).render(news=(ROOT / "content/news.html").read_text(), highlights=highlights)
+def news_sort_key(item):
+    value = item["date"]
+    if not re.fullmatch(r"\d{4}(?:-\d{2}(?:-\d{2})?)?", value):
+        raise ValueError(f"News date must be YYYY, YYYY-MM, or YYYY-MM-DD: {value}")
+    parts = [int(x) for x in value.split("-")]
+    return tuple(parts + [13, 32][len(parts)-1:])
+news_items = json.loads((ROOT / "content/news.json").read_text())
+news_items.sort(key=news_sort_key, reverse=True)
+def news_row(item):
+    value = item["date"]
+    parts = value.split("-")
+    if len(parts) == 1:
+        label = value
+    elif len(parts) == 2:
+        label = date.fromisoformat(value + "-01").strftime("%B %Y")
+    else:
+        label = date.fromisoformat(value).strftime("%B %d, %Y")
+    content = item["html"]
+    badge = f'<time class="news-date" datetime="{value}">{label}</time> '
+    content = content.replace("<p>", "<p>" + badge, 1) if "<p>" in content else badge + content
+    return '<li>' + content + '</li>'
+news_html = '<ul class="news">' + ''.join(news_row(item) for item in news_items[:8]) + '</ul>'
+if len(news_items) > 8:
+    news_html += f'<details class="news-archive"><summary>Older news ({len(news_items)-8})</summary><ul class="news">' + ''.join(news_row(item) for item in news_items[8:]) + '</ul></details>'
+home = env.from_string((ROOT / "content/home.html").read_text()).render(news=news_html, highlights=highlights)
 render("index.html", "Home", home, "index.html")
 groups = json.loads((ROOT / "content/members.json").read_text())
 for group in groups:
