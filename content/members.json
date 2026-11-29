@@ -92,7 +92,7 @@
       {
         "name": "Xuan He",
         "photo": "xuan-he",
-        "role": "PhD Student",
+        "role": "PhD alumnus",
         "email": "xhe085@connect.hkust-gz.edu.cn",
         "url": "https://scholar.google.com/citations?user=y1A1wqEAAAAJ&hl=en",
         "bio": "PhD from HKUST; now electricity trader."
@@ -100,7 +100,7 @@
       {
         "name": "Ruohong Liu",
         "photo": "ruohong-liu",
-        "role": "Alumnus",
+        "role": "MPhil Alumnus",
         "email": "",
         "url": "https://scholar.google.com/citations?user=9O0UX44AAAAJ&hl=en",
         "bio": "MPhil from HKUST; now PhD student at Oxford."
@@ -108,7 +108,7 @@
       {
         "name": "Yuxin Pan",
         "photo": "yuxin-pan",
-        "role": "Alumnus",
+        "role": "PhD Alumnus",
         "email": "yuxin.pan@connect.ust.hk",
         "url": "https://scholar.google.com/citations?user=hqYFb80AAAAJ&hl=zh-CN",
         "bio": "PhD from HKUST; now Postdoctoral Researcher at City University of Hong Kong."
@@ -116,7 +116,7 @@
             {
         "name": "Qingyan Zhu",
         "photo": "qingyan-zhu",
-        "role": "Alumnus",
+        "role": "MPhil Alumnus",
         "email": "",
         "url": "",
         "bio": "MPhil from HKUST; now Machine Learning Engineer at NIO."
@@ -140,7 +140,7 @@
         "role": "2026",
         "email": "",
         "url": "",
-        "bio": "UNAM; Mitacs Globalink."
+        "bio": "UNAM; Mitacs Globalink visitor 2026."
       },
       {
         "name": "Marko Kljakic",
@@ -180,7 +180,7 @@
         "role": "2025",
         "email": "",
         "url": "",
-        "bio": "ECNU; UARE Program."
+        "bio": "ECNU; UARE Program 2025."
       },
       {
         "name": "Jinzhao Lian",
@@ -188,7 +188,7 @@
         "role": "2025",
         "email": "",
         "url": "",
-        "bio": "RUC; CSC."
+        "bio": "Visitor from Renmin University of China."
       },
       {
         "name": "Zequan Fang",
@@ -196,7 +196,7 @@
         "role": "2025",
         "email": "",
         "url": "",
-        "bio": "HUST; CSC."
+        "bio": "Visitor from Huazhong University of Science and Technology. Now PhD student at CUHK Shenzhen."
       },
       {
         "name": "Xinyi Liu",
@@ -204,7 +204,7 @@
         "role": "2025",
         "email": "xinyi.liu.th@dartmouth.edu",
         "url": "https://www.linkedin.com/in/xinyi-liu-33b470355",
-        "bio": "Interested in power system operation and optimization that reveal new structures and insights at the intersection of disciplines. In free time, I enjoy playing the piano and various sports."
+        "bio": "Now PhD student at Dartmouth. Interested in power system operation and optimization that reveal new structures and insights at the intersection of disciplines. In free time, I enjoy playing the piano and various sports."
       },
       {
         "name": "Arnav Kumar",
