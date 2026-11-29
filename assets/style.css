@@ -181,3 +181,13 @@ nav .nav-name { margin-left: auto; border-left: 1px solid rgba(255,255,255,.35);
 .publication-tabs a:hover { background: #edf4ef; }
 .publication-section { scroll-margin-top: 20px; border-bottom: 0; }
 .member-bio { padding: 18px; }
+
+/* Section shortcuts appear only on About. */
+.about-subnav { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px 22px; padding: 11px 12px; background: #f2f6f3; border-bottom: 1px solid #d7e3da; position: sticky; top: 0; z-index: 10; }
+.about-subnav a { color: var(--green); font-size: 14px; font-weight: 600; padding: 3px 0; }
+.about-section { scroll-margin-top: 105px; }
+.talk-list li { grid-template-columns: 115px minmax(0,1fr); }
+.talk-links { margin-top: 5px; font-size: 14px; }
+.upcoming-label { display: inline-block; margin-left: 7px; color: var(--green); background: #edf4ef; padding: 1px 6px; border-radius: 3px; font-size: 12px; }
+@media (max-width: 560px) { .about-subnav { gap: 8px 16px; } .talk-list li { grid-template-columns: 90px minmax(0,1fr); } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
