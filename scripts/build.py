@@ -71,7 +71,18 @@ for slug, meta in metadata.items():
     render(f"papers/{slug}.html", p["title"], body, "publications.html", "../")
 home = env.from_string((ROOT / "content/home.html").read_text()).render(news=(ROOT / "content/news.html").read_text(), highlights=highlights)
 render("index.html", "Home", home, "index.html")
-for page, title in [("people", "Group"), ("courses", "Courses")]:
+groups = json.loads((ROOT / "content/members.json").read_text())
+for group in groups:
+    for member in group["members"]:
+        stem = member["photo"]
+        if not re.fullmatch(r"[a-z0-9-]+", stem):
+            raise ValueError(f"Invalid member photo name: {stem}")
+        photo = next((f"assets/people/{stem}{ext}" for ext in (".jpg", ".jpeg", ".png", ".webp")
+                      if (ROOT / f"assets/people/{stem}{ext}").is_file()), "assets/people/default.png")
+        member.update(photo_url=photo, is_default=photo.endswith("/default.png"))
+group_body = env.from_string((ROOT / "content/people.html").read_text()).render(groups=groups)
+render("people.html", "Group", group_body, "people.html")
+for page, title in [("courses", "Courses")]:
     render(page + ".html", title, (ROOT / "content" / (page + ".html")).read_text(), page + ".html")
 (OUT / ".nojekyll").touch()
 print(f"Built {len(papers)} publications and {len(highlights)} paper introductions in {OUT}")
