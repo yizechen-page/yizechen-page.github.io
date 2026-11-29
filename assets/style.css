@@ -1,12 +1,13 @@
 :root {
   --green: #1a5632;
+  --nav-green: #286442;
   --gold: #fdb913;
   --deep-green: #033319;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body {
-  max-width: 840px;
+  max-width: 924px;
   margin: auto;
   padding: 20px;
   font-family: Arial, Helvetica, sans-serif;
@@ -27,7 +28,7 @@ nav {
   flex-wrap: wrap;
   gap: 6px;
   padding: 4px 12px;
-  background: var(--deep-green);
+  background: var(--nav-green);
   border-bottom: 2px solid var(--gold);
   border-radius: 5px 5px 0 0;
 }
@@ -124,3 +125,18 @@ footer {
   nav a { padding: 4px 9px; font-size: 14px; }
   .profile p { overflow-wrap: anywhere; }
 }
+
+/* Member cards: three on desktop, two on tablets, one on phones. */
+.member-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin: 18px 0 30px; }
+.member-card { border: 1px solid #d7ddd8; background: #fff; padding: 18px; text-align: center; min-width: 0; }
+.member-photo { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; object-position: center 25%; margin-bottom: 17px; }
+.member-photo.is-default { object-fit: contain; padding: 18px; background: #fafbf8; }
+.member-card h3 { font-size: 16px; line-height: 1.4; margin: 0 0 5px; }
+.member-card h3 a { color: inherit; }
+.member-card h3 a:hover { color: var(--green); }
+.member-card p { font-size: 14px; line-height: 1.5; margin: 5px 0 0; }
+.member-card .member-role { font-style: italic; color: #555; }
+.member-card .member-email { font-size: 13px; overflow-wrap: anywhere; }
+.member-card .member-description { margin-top: 9px; color: #444; }
+@media (max-width: 740px) { .member-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .member-grid { grid-template-columns: 1fr; } .member-card { width: 100%; max-width: 340px; margin: auto; } }
