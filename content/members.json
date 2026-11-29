@@ -1,0 +1,97 @@
+[
+  {
+    "title": "PhD Students",
+    "members": [
+      {
+        "name": "Nardos Abera",
+        "photo": "nardos-abera",
+        "role": "PhD Student",
+        "email": "nbelay@ualberta.ca",
+        "url": "https://scholar.google.com/citations?user=YqeXmL8AAAAJ&hl=en",
+        "description": "co-advised with Petr Musilek"
+      },
+      {
+        "name": "Mariam Mughees",
+        "photo": "mariam-mughees",
+        "role": "PhD Student",
+        "email": "mughees@ualberta.ca",
+        "url": "https://scholar.google.com/citations?user=4BXGag8AAAAJ&hl=en",
+        "description": "co-advised with Ryan Yunwei Li"
+      },
+      {
+        "name": "Xuan He",
+        "photo": "xuan-he",
+        "role": "PhD Student",
+        "email": "xhe085@connect.hkust-gz.edu.cn",
+        "url": "https://scholar.google.com/citations?user=y1A1wqEAAAAJ&hl=en",
+        "description": "co-advised with Danny Tsang@HKUST"
+      },
+      {
+        "name": "Chengyang Gu",
+        "photo": "chengyang-gu",
+        "role": "PhD Student",
+        "email": "cgu893@connect.hkust-gz.edu.cn",
+        "url": "https://scholar.google.com/citations?user=sDZf3BgAAAAJ&hl=en",
+        "description": "co-advised with Hui Xiong@HKUST"
+      },
+      {
+        "name": "Siyang Li",
+        "photo": "siyang-li",
+        "role": "PhD Student",
+        "email": "sli572@connect.hkust-gz.edu.cn",
+        "url": "https://scholar.google.com/citations?user=oXA7mVEAAAAJ&hl=en",
+        "description": "co-advised with Hui Xiong@HKUST"
+      },
+      {
+        "name": "Chen Yang",
+        "photo": "chen-yang",
+        "role": "PhD Student",
+        "email": "cyang529@connect.hkust-gz.edu.cn",
+        "url": "",
+        "description": "co-advised with Danny Tsang@HKUST"
+      },
+      {
+        "name": "Peixian Huang",
+        "photo": "peixian-huang",
+        "role": "PhD Student",
+        "email": "peixian4@ualberta.ca",
+        "url": "",
+        "description": ""
+      },
+      {
+        "name": "Omar Tounsi",
+        "photo": "omar-tounsi",
+        "role": "PhD Student",
+        "email": "tounsi@ualberta.ca",
+        "url": "",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "title": "MSc Students",
+    "members": [
+      {
+        "name": "Jaskeerat Singh",
+        "photo": "jaskeerat-singh",
+        "role": "MSc Student",
+        "email": "jaskeer1@ualberta.ca",
+        "url": "https://www.linkedin.com/in/jassingh123/",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "title": "Postdoctoral Researchers",
+    "members": [
+      {
+        "name": "Xiaogui Zheng",
+        "photo": "xiaogui-zheng",
+        "role": "Postdoctoral Researcher",
+        "email": "xiaogui@ualberta.ca",
+        "url": "",
+        "description": "PhD from University of Regina, co-advised with Evan Davies"
+      }
+    ]
+  }
+]
