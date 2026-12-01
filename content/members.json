@@ -8,7 +8,7 @@
         "role": "PhD Student",
         "email": "nbelay@ualberta.ca",
         "url": "https://scholar.google.com/citations?user=YqeXmL8AAAAJ&hl=en",
-        "bio": "co-advised with Petr Musilek"
+        "bio": "My research focuses on control, optimization, and ML.  Application areas include power and energy management in AI data centers. Outside of research, I enjoy playing the harp. Co-advised with Petr Musilek"
       },
       {
         "name": "Mariam Mughees",
@@ -82,7 +82,7 @@
         "role": "Postdoctoral Researcher",
         "email": "xiaogui@ualberta.ca",
         "url": "",
-        "bio": "PhD from University of Regina, co-advised with Evan Davies"
+        "bio": "Xiaogui (Sheren) Zheng uses economic and energy systems models to study how climate policies affect energy use and emissions. She is currently developing the buildings module in GCAM-Canada to explore how homes and commercial buildings can reduce emissions across Canada’s provinces and territories. In her free time, she enjoys short hikes and the occasional game of badminton. PhD from University of Regina, co-advised with Evan Davies"
       }
     ]
   },
@@ -101,9 +101,9 @@
         "name": "Ruohong Liu",
         "photo": "ruohong-liu",
         "role": "MPhil Alumnus",
-        "email": "",
+        "email": "ruohong.liu@eng.ox.ac.uk",
         "url": "https://scholar.google.com/citations?user=9O0UX44AAAAJ&hl=en",
-        "bio": "MPhil from HKUST; now PhD student at Oxford."
+        "bio": "MPhil from HKUST; now PhD student at Oxford. My research focuses on learning-accelerated combinatorial optimization for power systems. Outside of research, I love anything unrelated to STEM, from painting and reading history or fiction to visiting cultural landmarks."
       },
       {
         "name": "Yuxin Pan",
@@ -111,7 +111,7 @@
         "role": "PhD Alumnus",
         "email": "yuxin.pan@connect.ust.hk",
         "url": "https://scholar.google.com/citations?user=hqYFb80AAAAJ&hl=zh-CN",
-        "bio": "PhD from HKUST; now Postdoctoral Researcher at City University of Hong Kong."
+        "bio": "Yuxin Pan received his Ph.D. from the Hong Kong University of Science and Technology. His research interests include reinforcement learning, combinatorial optimization, multi-objective optimization, and their applications and extensions to problems in the context of LLMs."
       },
             {
         "name": "Qingyan Zhu",
@@ -126,6 +126,30 @@
   {
     "title": "Visiting Students, Undergrads, and Interns",
     "members": [
+            {
+        "name": "Camila Pamela Acosta Arostegui",
+        "photo": "camila-acosta",
+        "role": "2026",
+        "email": "",
+        "url": "",
+        "bio": "I'm Camila Acosta, a data science graduate from Peru who is genuinely curious about the math behind machine learning and statistics. I'm currently researching recursive self-improvement in LLM agents. In my free time, I enjoy playing guitar."
+      },
+            {
+        "name": "Daniel Xie",
+        "photo": "daniel-xie",
+        "role": "2026",
+        "email": "",
+        "url": "",
+        "bio": "Alberta; Dean's Research Award."
+      },
+            {
+        "name": "Sayujya Adhikary",
+        "photo": "sayujya-adhikary",
+        "role": "2026",
+        "email": "",
+        "url": "",
+        "bio": "Alberta; Dean's Research Award."
+      },
       {
         "name": "Marwan Belquas",
         "photo": "marwan-belquas",
@@ -146,9 +170,9 @@
         "name": "Marko Kljakic",
         "photo": "marko-kljakic",
         "role": "2026",
-        "email": "",
+        "email": "marko.kljakic1@gmail.com",
         "url": "",
-        "bio": "Alberta."
+        "bio": "Research assistant/student at UAlberta. I like to work with robotics and computer vision, in which I recently on an autonomous tennis ball collector robot. In my free time, I like to repair and mod video game consoles, as well as collect vinyls."
       },
       {
         "name": "Daksh Sethi",
@@ -180,15 +204,15 @@
         "role": "2025",
         "email": "",
         "url": "",
-        "bio": "ECNU; UARE Program 2025."
+        "bio": "ECNU; UARE Program 2025. My research interests lie in AI agents and multimodal learning, particularly in exploring how intelligent systems can learn, reason, and adapt across different modalities. My time conducting research in Canada remains one of the most memorable and meaningful experiences of my academic journey."
       },
       {
         "name": "Jinzhao Lian",
         "photo": "jinzhao-lian",
         "role": "2025",
-        "email": "",
+        "email": "2023201891@ruc.edu.cn,",
         "url": "",
-        "bio": "Visitor from Renmin University of China."
+        "bio": "Visitor from Renmin University of China. Interested in efficient foundation model systems and agentic workloads. In free time, I enjoy fitness and skiing."
       },
       {
         "name": "Zequan Fang",
@@ -218,9 +242,11 @@
         "name": "Ayodeji Oyelakin",
         "photo": "ayodeji-oyelakin",
         "role": "2025",
-        "email": "",
-        "url": "",
-        "bio": "Birmingham City University; Mitacs Globalink."
+        "email": "ayodejioyelakin2031@gmail.com",
+        "url": "https://www.linkedin.com/in/ayodejioyelakin/",
+        "bio": "Mitacs Globalink Program. I am an Electronic Engineering undergraduate at Birmingham City University with interests in irobotics, control systems, embedded systems and intelligent manufacturing. I am particularly interested in applying emerging technologies to solve practical engineering challenges and improve industrial processes. Outside engineering, I enjoy DJ-ing.
+
+"
       },
       {
         "name": "Xiaowei Wang",
