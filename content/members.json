@@ -16,7 +16,7 @@
         "role": "PhD Student",
         "email": "mughees@ualberta.ca",
         "url": "https://scholar.google.com/citations?user=4BXGag8AAAAJ&hl=en",
-        "bio": "co-advised with Ryan Yunwei Li"
+        "bio": "Machine learning for power systems and data centres. Co-advised with Ryan Yunwei Li"
       },
       {
         "name": "Chengyang Gu",
@@ -24,7 +24,7 @@
         "role": "PhD Student",
         "email": "cgu893@connect.hkust-gz.edu.cn",
         "url": "https://scholar.google.com/citations?user=sDZf3BgAAAAJ&hl=en",
-        "bio": "co-advised with Hui Xiong@HKUST"
+        "bio": "Optimal Control, Reward shaping/Credit assignment in RL, and post-training of LLM Agents. Co-advised with Hui Xiong@HKUST"
       },
       {
         "name": "Siyang Li",
@@ -32,7 +32,7 @@
         "role": "PhD Student",
         "email": "sli572@connect.hkust-gz.edu.cn",
         "url": "https://scholar.google.com/citations?user=oXA7mVEAAAAJ&hl=en",
-        "bio": "co-advised with Hui Xiong@HKUST"
+        "bio": "Time Series Foundation Model, Multimodal Time Series Agent, Co-founder of Lumiwave AI. Co-advised with Hui Xiong@HKUST"
       },
       {
         "name": "Chen Yang",
